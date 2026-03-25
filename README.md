@@ -64,7 +64,7 @@ DASHSCOPE_API_KEY=""
 ## 安装与运行
 1. 克隆项目到本地：
     ```bash
-    git clone https://github.com/yhyshiroha/MovieRAG.git
+    git clone https://github.com/YHYShiroha/MovieRAG.git
     ```
 2. 安装依赖：
      ```bash
